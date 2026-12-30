@@ -1,1 +1,38 @@
 
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GAME ZONE</title>
+<style>
+body{background:#10172b;color:white;text-align:center;font-family:Arial;padding:20px}
+h1{color:#35d5ff}
+.game{background:#202e50;padding:20px;margin:15px;border-radius:15px}
+button{background:#795cff;color:white;padding:14px;border:0;border-radius:10px;font-size:17px}
+</style>
+</head>
+<body>
+<h1>🎮 GAME ZONE</h1>
+<h2>Welcome to My Gaming Website</h2>
+<div class="game">
+<h2>🎯 Quick Click</h2>
+<button onclick="alert('Game Started!')">Play Now</button>
+</div>
+<div class="game">
+<h2>🔢 Number Game</h2>
+<button onclick="guess()">Play Now</button>
+</div>
+<div class="game">
+<h2>🧠 Memory Game</h2>
+<button onclick="alert('Memory Game Started!')">Play Now</button>
+</div>
+<script>
+function guess(){
+let n=Math.floor(Math.random()*10)+1;
+let a=prompt("Guess a number from 1 to 10");
+alert(Number(a)===n?"You Win!":"The number was "+n);
+}
+</script>
+</body>
+</html>
+
